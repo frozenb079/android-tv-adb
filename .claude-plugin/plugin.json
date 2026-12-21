@@ -1,0 +1,19 @@
+{
+  "name": "android-tv-adb",
+  "version": "1.0.0",
+  "description": "Clean up, speed up and set up Android TV, Google TV, Yandex TV, Xiaomi Mi TV and weak Android phones over network ADB, safely and reversibly.",
+  "license": "MIT",
+  "keywords": [
+    "android-tv",
+    "adb",
+    "debloat",
+    "smart-tv",
+    "smarttube"
+  ],
+  "author": {
+    "name": "frozenb079",
+    "url": "https://github.com/frozenb079"
+  },
+  "homepage": "https://github.com/frozenb079/android-tv-adb",
+  "repository": "https://github.com/frozenb079/android-tv-adb"
+}

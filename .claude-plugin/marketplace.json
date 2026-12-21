@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "android-tv-adb",
+  "description": "Field-tested Claude Code skill for tuning Android TVs and boxes over ADB.",
+  "owner": {
+    "name": "frozenb079",
+    "url": "https://github.com/frozenb079"
+  },
+  "plugins": [
+    {
+      "name": "android-tv-adb",
+      "description": "Debloat, autostart limits, launcher swap, YouTube via SmartTube and VPN/proxy, remote button remap — with backups and one-command rollback.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
